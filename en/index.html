@@ -48,7 +48,7 @@
 
 <div class="flex items-center gap-2 bg-[#f4f4f4] border border-[#e0e0e0] px-3 py-1 text-[12px]">
 <span class="inline-block w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
-<span class="font-mono text-[11px] text-on-surface">OMIE / REE data: <strong class="text-primary font-semibold">12/12 23:39</strong></span>
+<span class="font-mono text-[11px] text-on-surface">OMIE / REE data: <strong class="text-primary font-semibold">12/12 23:53</strong></span>
 <span class="border-l border-[#e0e0e0] pl-2 font-mono text-[10px] text-on-surface-variant">BOE 2024/2025</span>
 </div>
 
@@ -171,6 +171,9 @@ Simulate Bill
   
 
 
+  
+  
+
 <div class="bg-[#e0e0e0] border border-[#c6c6c6] p-4 flex flex-col justify-between border-t-2 border-t-on-surface">
 <div>
 <div class="flex items-center justify-between pb-2 border-b border-[#c6c6c6]">
@@ -180,8 +183,8 @@ Simulate Bill
 </span>
 </div>
 <div class="mt-2.5">
-<h2 class="font-headline text-[16px] leading-[22px] text-on-surface font-semibold">Fixed tariff recommended now</h2>
-<p class="text-[12px] leading-[18px] text-on-surface-variant mt-1">Top 5 fixed tariffs (0.107 €/kWh) beat estimated PVPC (0.228 €/kWh) over the last 90 days: 29 €/mo vs 62 €/mo for an average home.</p>
+<h2 class="font-headline text-[16px] leading-[22px] text-on-surface font-semibold">Fixed tariff is the cheaper option</h2>
+<p class="text-[12px] leading-[18px] text-on-surface-variant mt-1">For a 270 kWh/month profile, PVPC would cost €62.03/month versus €28.89/month on the fixed benchmark at €0.107/kWh. With 5 fixed tariffs available, the bill comparison indicates negative savings for PVPC (-€99.41, -114.7%), making the fixed tariff clearly preferable.</p>
 </div>
 </div>
 <div class="mt-4 pt-2 border-t border-[#c6c6c6] flex items-center justify-between"><span class="font-mono text-[11px] text-tertiary font-semibold">Fixed savings: 99€ / quarter</span>
@@ -565,54 +568,54 @@ Peak Band (P1) <span class="inline-flex items-center px-1.5 py-0.5 font-mono tex
 
 <div class="bg-white border border-[#e0e0e0] flex flex-col">
 
-<div class="w-full h-44 border-b border-[#e0e0e0] bg-cover bg-center" style="background-image: url('/img/factors/local_fire_department.jpg')"></div>
-
-<div class="p-4 flex-1 flex flex-col justify-between">
-<div>
-<div class="flex items-center gap-1.5 text-tertiary font-mono text-[11px] font-semibold">
-<span class="material-symbols-outlined text-[15px]">local_fire_department</span>
-<span>WINTER GAS SPIKES</span>
-</div>
-<h3 class="font-headline text-[16px] leading-[22px] text-on-surface font-semibold mt-1.5">Gas drives the evening peaks</h3>
-<p class="text-[13px] leading-[19px] text-on-surface-variant mt-1.5">Heating demand pushes gas (MIBGAS) prices up exactly when electricity use peaks: the 18–22h slot in November keeps hitting new highs, with a 380 €/MWh spike on Nov 4 at 20:00.</p>
-</div>
-<div class="mt-4 pt-2 border-t border-[#e0e0e0] font-mono text-[11px] text-tertiary font-semibold">Direct impact: &#43;68% period average vs the previous quarter</div>
-</div>
-</div>
-
-
-<div class="bg-white border border-[#e0e0e0] flex flex-col">
-
-<div class="w-full h-44 border-b border-[#e0e0e0] bg-cover bg-center" style="background-image: url('/img/factors/air.svg')"></div>
-
-<div class="p-4 flex-1 flex flex-col justify-between">
-<div>
-<div class="flex items-center gap-1.5 text-error font-mono text-[11px] font-semibold">
-<span class="material-symbols-outlined text-[15px]">air</span>
-<span>WIND: ZERO-PRICE DAYS</span>
-</div>
-<h3 class="font-headline text-[16px] leading-[22px] text-on-surface font-semibold mt-1.5">21 days at zero or negative price</h3>
-<p class="text-[13px] leading-[19px] text-on-surface-variant mt-1.5">Wind production pushed the pool price to 0 €/MWh (or below) on a quarter of the days in the period, even in late autumn. The cheapest day was Oct 18, averaging just 76.3 €/MWh.</p>
-</div>
-<div class="mt-4 pt-2 border-t border-[#e0e0e0] font-mono text-[11px] text-error font-semibold">Direct impact: up to -100% in windy slots</div>
-</div>
-</div>
-
-
-<div class="bg-white border border-[#e0e0e0] flex flex-col">
-
 <div class="w-full h-44 border-b border-[#e0e0e0] bg-cover bg-center" style="background-image: url('/img/factors/bolt.svg')"></div>
 
 <div class="p-4 flex-1 flex flex-col justify-between">
 <div>
-<div class="flex items-center gap-1.5 text-primary font-mono text-[11px] font-semibold">
+<div class="flex items-center gap-1.5 text-tertiary font-mono text-[11px] font-semibold">
 <span class="material-symbols-outlined text-[15px]">bolt</span>
-<span>OFF-PEAK NOT CHEAP</span>
+<span>price_volatility</span>
 </div>
-<h3 class="font-headline text-[16px] leading-[22px] text-on-surface font-semibold mt-1.5">This time the night doesn&#39;t pay off</h3>
-<p class="text-[13px] leading-[19px] text-on-surface-variant mt-1.5">Normally the off-peak (night) slot is the cheapest. This period it&#39;s the opposite: off-peak 0.217 €/kWh vs mid-peak 0.201 and peak 0.209. With nighttime heating demand and no solar output, charging your home or car &#39;at night&#39; no longer guarantees savings.</p>
+<h3 class="font-headline text-[16px] leading-[22px] text-on-surface font-semibold mt-1.5">Extreme wholesale price swings</h3>
+<p class="text-[13px] leading-[19px] text-on-surface-variant mt-1.5">Prices ranged from -6 €/MWh to a peak of 380 €/MWh, creating high uncertainty for PVPC bills.</p>
 </div>
-<div class="mt-4 pt-2 border-t border-[#e0e0e0] font-mono text-[11px] text-primary font-semibold">Direct impact: off-peak costs ~8% more than mid-peak this period</div>
+<div class="mt-4 pt-2 border-t border-[#e0e0e0] font-mono text-[11px] text-tertiary font-semibold">high</div>
+</div>
+</div>
+
+
+<div class="bg-white border border-[#e0e0e0] flex flex-col">
+
+<div class="w-full h-44 border-b border-[#e0e0e0] bg-cover bg-center" style="background-image: url('/img/factors/solar_power.jpg')"></div>
+
+<div class="p-4 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1.5 text-error font-mono text-[11px] font-semibold">
+<span class="material-symbols-outlined text-[15px]">solar_power</span>
+<span>renewable_output</span>
+</div>
+<h3 class="font-headline text-[16px] leading-[22px] text-on-surface font-semibold mt-1.5">Zero-price days from renewables</h3>
+<p class="text-[13px] leading-[19px] text-on-surface-variant mt-1.5">14 days with zero wholesale prices reflect strong renewable generation, but the average remains elevated at 170.2 €/MWh.</p>
+</div>
+<div class="mt-4 pt-2 border-t border-[#e0e0e0] font-mono text-[11px] text-error font-semibold">medium</div>
+</div>
+</div>
+
+
+<div class="bg-white border border-[#e0e0e0] flex flex-col">
+
+<div class="w-full h-44 border-b border-[#e0e0e0] bg-cover bg-center" style="background-image: url('/img/factors/local_fire_department.jpg')"></div>
+
+<div class="p-4 flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-1.5 text-primary font-mono text-[11px] font-semibold">
+<span class="material-symbols-outlined text-[15px]">local_fire_department</span>
+<span>fixed_tariffs</span>
+</div>
+<h3 class="font-headline text-[16px] leading-[22px] text-on-surface font-semibold mt-1.5">Multiple fixed tariffs available</h3>
+<p class="text-[13px] leading-[19px] text-on-surface-variant mt-1.5">5 fixed tariffs are benchmarked at €0.107/kWh, offering price certainty against PVPC volatility.</p>
+</div>
+<div class="mt-4 pt-2 border-t border-[#e0e0e0] font-mono text-[11px] text-primary font-semibold">high</div>
 </div>
 </div>
 

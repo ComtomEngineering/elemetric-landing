@@ -1,44 +1,53 @@
 {
-  "generated_at": "2026-11-16T21:35:00Z",
-  "period_start": "2026-08-18",
-  "period_end": "2026-11-16",
+  "generated_at": "2026-12-12T23:50:19Z",
+  "period_start": "2026-09-13",
+  "period_end": "2026-12-12",
   "metric_notes": {
-    "avg": "Media de 90 días: 155,94 €/MWh. Sube un +68,1% frente al periodo anterior (92,77 €/MWh): tendencia alcista clara desde agosto (≈123 €/MWh semanales) hasta la semana del 2 de noviembre (222,4 €/MWh).",
-    "min": "Precio más bajo de la ventana: 0 €/MWh el 18/10 a las 11:00. 21 días con precios ≤ 0,001 €/MWh (~24% del periodo): la eólica sigue regalando energía incluso en invierno.",
-    "max": "Máximo absoluto: 380 €/MWh el 04/11 a las 20:00. El día más caro fue el 04/11, con media de 257,6 €/MWh."
+    "avg": "El precio medio de los últimos 90 días fue de 170,2 €/MWh, un +50,8 % superior al periodo anterior, con un PVPC medio de 0,228 €/kWh.",
+    "min": "El mínimo fue de -6 €/MWh (0,024 €/kWh) el 2026-04-19 a las 16:00.",
+    "max": "El máximo fue de 380 €/MWh (0,47 €/kWh) el 2026-11-04 a las 20:00."
   },
   "verdict": {
-    "label": "NEUTRAL",
-    "title": "Sin tarifa fija de referencia este periodo",
-    "body": "No hay tarifas fijas (24h) recientes en base de datos para comparar, así que no podemos afirmar si PVPC o una tarifa plana ahorra ahora. La estimación PVPC del periodo es 0,211 €/kWh. Con picos de gas a 380 €/MWh en las horas punta de noviembre, quien tenga tarifa fija reciente probablemente esté ahorrando; si estás en PVPC, desplaza consumo a los huecos de precio cero."
+    "label": "FIJA",
+    "title": "Tarifa fija recomendada",
+    "body": "Para este perfil (270 kWh/mes), la comparación indica un ahorro de -99,41 € (-114,7 %) con PVPC frente a la tarifa fija de referencia (0,107 €/kWh, 5 tarifas disponibles). La tarifa fija es más económica y estable."
   },
   "factors": [
     {
-      "tag": "PICOS DE GAS EN INVIERNO",
-      "icon": "local_fire_department",
-      "title": "El gas dispara las horas punta",
-      "body": "La demanda de calefacción encarece el gas (MIBGAS) justo cuando más se consume electricidad: la franja 18–22h de noviembre marca máximos repetidos, con un pico de 380 €/MWh el 4 de noviembre a las 20:00.",
-      "impact": "Impacto directo: +68% en la media del periodo frente al trimestre anterior"
-    },
-    {
-      "tag": "EÓLICA: DÍAS A CERO",
-      "icon": "air",
-      "title": "21 días con precio cero o negativo",
-      "body": "La producción eólica ha llevado el precio del pool a 0 €/MWh (o menos) en un cuarto de los días del periodo, incluso en otoño-invierno. El día más barato fue el 18/10, con media de solo 76,3 €/MWh.",
-      "impact": "Impacto directo: hasta -100% en las franjas con viento"
-    },
-    {
-      "tag": "VALLE NO ES BARATO",
+      "tag": "volatilidad_extrema",
       "icon": "bolt",
-      "title": "Esta vez la noche no compensa",
-      "body": "Lo habitual es que el valle (noche) sea el tramo más barato. En este periodo pasa al revés: valle 0,217 €/kWh frente a llano 0,201 y punta 0,209. Con demanda nocturna de calefacción y poca producción solar, cargar la casa o el coche 'de noche' ya no garantiza ahorro.",
-      "impact": "Impacto directo: el valle cuesta ~8% más que el llano este periodo"
+      "title": "Volatilidad extrema de precios",
+      "body": "Los precios oscilaron entre -6 €/MWh y 380 €/MWh, con un encarecimiento del +50,8 % respecto al trimestre previo.",
+      "impact": "alta"
+    },
+    {
+      "tag": "horas_cero",
+      "icon": "solar_power",
+      "title": "14 días con precio cero",
+      "body": "Se registraron 14 días con precio nulo en el mercado PVPC, impulsados por la generación renovable.",
+      "impact": "media"
+    },
+    {
+      "tag": "pico_invierno",
+      "icon": "local_fire_department",
+      "title": "Pico invernal de noviembre",
+      "body": "El máximo de 380 €/MWh se alcanzó el 4 de noviembre a las 20:00, reflejando la tensión estacional de la demanda.",
+      "impact": "alta"
     }
   ],
-  "golden_rule": "En invierno el mapa cambia: mira los días de viento (precio cero) en vez de la hora, y evita la franja 18–22h de noviembre a toda costa.",
+  "golden_rule": "Con este perfil de consumo, la tarifa fija a 0,107 €/kWh es más estable y económica que el PVPC; evita la exposición a picos superiores a 300 €/MWh.",
   "annotations": [
-    {"date": "2026-11-04", "time": "20:00", "text": "MÁXIMO DEL PERIODO (380 €/MWh)", "kind": "max"},
-    {"date": "2026-10-18", "time": "11:00", "text": "PRECIO CERO POR EÓLICA", "kind": "min"},
-    {"date": "2026-08-23", "time": "12:00", "text": "PRECIO NEGATIVO (-2,1 €/MWh)", "kind": "min"}
+    {
+      "date": "2026-04-19",
+      "time": "16:00",
+      "text": "Precio mínimo de -6 €/MWh (0,024 €/kWh).",
+      "kind": "min"
+    },
+    {
+      "date": "2026-11-04",
+      "time": "20:00",
+      "text": "Precio máximo de 380 €/MWh (0,47 €/kWh).",
+      "kind": "max"
+    }
   ]
 }

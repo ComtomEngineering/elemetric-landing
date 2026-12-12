@@ -1,44 +1,53 @@
 {
-  "generated_at": "2026-11-16T21:35:00Z",
-  "period_start": "2026-08-18",
-  "period_end": "2026-11-16",
+  "generated_at": "2026-12-12T23:50:19Z",
+  "period_start": "2026-09-13",
+  "period_end": "2026-12-12",
   "metric_notes": {
-    "avg": "90-day average: 155.94 €/MWh. Up +68.1% vs the previous period (92.77 €/MWh): a clear upward trend from August (≈123 €/MWh weekly) to the week of Nov 2 (222.4 €/MWh).",
-    "min": "Lowest price in the window: 0 €/MWh on Oct 18 at 11:00. 21 days with prices ≤ 0.001 €/MWh (~24% of the period): wind keeps giving energy away even in winter.",
-    "max": "Absolute maximum: 380 €/MWh on Nov 4 at 20:00. The most expensive day was Nov 4, with an average of 257.6 €/MWh."
+    "avg": "The 90-day average wholesale price was 170.2 €/MWh, 50.8% above the previous period average of 112.88 €/MWh.",
+    "min": "The minimum price was -6 €/MWh (0.024 €/kWh) on 2026-04-19 at 16:00.",
+    "max": "The maximum price reached 380 €/MWh (0.47 €/kWh) on 2026-11-04 at 20:00."
   },
   "verdict": {
-    "label": "NEUTRAL",
-    "title": "No fixed-tariff benchmark this period",
-    "body": "There are no recent fixed (24h) tariffs in the database to compare against, so we cannot say whether PVPC or a flat tariff saves money right now. The estimated PVPC price for the period is 0.211 €/kWh. With gas-driven peaks of 380 €/MWh in November evening hours, anyone on a recent fixed tariff is probably saving; if you are on PVPC, shift consumption to the zero-price windows."
+    "label": "FIJA",
+    "title": "Fixed tariff is the cheaper option",
+    "body": "For a 270 kWh/month profile, PVPC would cost €62.03/month versus €28.89/month on the fixed benchmark at €0.107/kWh. With 5 fixed tariffs available, the bill comparison indicates negative savings for PVPC (-€99.41, -114.7%), making the fixed tariff clearly preferable."
   },
   "factors": [
     {
-      "tag": "WINTER GAS SPIKES",
-      "icon": "local_fire_department",
-      "title": "Gas drives the evening peaks",
-      "body": "Heating demand pushes gas (MIBGAS) prices up exactly when electricity use peaks: the 18–22h slot in November keeps hitting new highs, with a 380 €/MWh spike on Nov 4 at 20:00.",
-      "impact": "Direct impact: +68% period average vs the previous quarter"
-    },
-    {
-      "tag": "WIND: ZERO-PRICE DAYS",
-      "icon": "air",
-      "title": "21 days at zero or negative price",
-      "body": "Wind production pushed the pool price to 0 €/MWh (or below) on a quarter of the days in the period, even in late autumn. The cheapest day was Oct 18, averaging just 76.3 €/MWh.",
-      "impact": "Direct impact: up to -100% in windy slots"
-    },
-    {
-      "tag": "OFF-PEAK NOT CHEAP",
+      "tag": "price_volatility",
       "icon": "bolt",
-      "title": "This time the night doesn't pay off",
-      "body": "Normally the off-peak (night) slot is the cheapest. This period it's the opposite: off-peak 0.217 €/kWh vs mid-peak 0.201 and peak 0.209. With nighttime heating demand and no solar output, charging your home or car 'at night' no longer guarantees savings.",
-      "impact": "Direct impact: off-peak costs ~8% more than mid-peak this period"
+      "title": "Extreme wholesale price swings",
+      "body": "Prices ranged from -6 €/MWh to a peak of 380 €/MWh, creating high uncertainty for PVPC bills.",
+      "impact": "high"
+    },
+    {
+      "tag": "renewable_output",
+      "icon": "solar_power",
+      "title": "Zero-price days from renewables",
+      "body": "14 days with zero wholesale prices reflect strong renewable generation, but the average remains elevated at 170.2 €/MWh.",
+      "impact": "medium"
+    },
+    {
+      "tag": "fixed_tariffs",
+      "icon": "local_fire_department",
+      "title": "Multiple fixed tariffs available",
+      "body": "5 fixed tariffs are benchmarked at €0.107/kWh, offering price certainty against PVPC volatility.",
+      "impact": "high"
     }
   ],
-  "golden_rule": "In winter the map changes: chase windy zero-price days instead of a time slot, and avoid November's 18–22h window at all costs.",
+  "golden_rule": "Choose a fixed tariff at €0.107/kWh if you want to avoid PVPC spikes like the 380 €/MWh maximum and stabilize your monthly bill.",
   "annotations": [
-    {"date": "2026-11-04", "time": "20:00", "text": "PERIOD MAX (380 €/MWh)", "kind": "max"},
-    {"date": "2026-10-18", "time": "11:00", "text": "ZERO PRICE FROM WIND", "kind": "min"},
-    {"date": "2026-08-23", "time": "12:00", "text": "NEGATIVE PRICE (-2.1 €/MWh)", "kind": "min"}
+    {
+      "date": "2026-04-19",
+      "time": "16:00",
+      "text": "Minimum wholesale price of -6 €/MWh (0.024 €/kWh).",
+      "kind": "min"
+    },
+    {
+      "date": "2026-11-04",
+      "time": "20:00",
+      "text": "Maximum wholesale price of 380 €/MWh (0.47 €/kWh).",
+      "kind": "max"
+    }
   ]
 }
