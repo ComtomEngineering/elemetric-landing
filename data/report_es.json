@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-12T23:50:19Z",
-  "period_start": "2026-09-13",
-  "period_end": "2026-12-12",
+  "generated_at": "2026-12-15T01:03:03Z",
+  "period_start": "2026-09-16",
+  "period_end": "2026-12-15",
   "metric_notes": {
-    "avg": "El precio medio de los últimos 90 días fue de 170,2 €/MWh, un +50,8 % superior al periodo anterior, con un PVPC medio de 0,228 €/kWh.",
-    "min": "El mínimo fue de -6 €/MWh (0,024 €/kWh) el 2026-04-19 a las 16:00.",
-    "max": "El máximo fue de 380 €/MWh (0,47 €/kWh) el 2026-11-04 a las 20:00."
+    "avg": "El precio medio del PVPC en los últimos 90 días fue de 171,63 €/MWh, un 49,7 % superior al periodo anterior.",
+    "min": "El precio mínimo registrado fue de -6 €/MWh (0,024 €/kWh) el 2026-04-19 a las 16:00.",
+    "max": "El precio máximo registrado fue de 380 €/MWh (0,47 €/kWh) el 2026-11-04 a las 20:00."
   },
   "verdict": {
     "label": "FIJA",
-    "title": "Tarifa fija recomendada",
-    "body": "Para este perfil (270 kWh/mes), la comparación indica un ahorro de -99,41 € (-114,7 %) con PVPC frente a la tarifa fija de referencia (0,107 €/kWh, 5 tarifas disponibles). La tarifa fija es más económica y estable."
+    "title": "Tarifa fija: la opción más ahorradora",
+    "body": "Con un precio fijo de referencia de 0,107 €/kWh y 5 tarifas disponibles, la factura mensual estimada es de 28,89 € frente a 62,68 € con PVPC. El indicador de ahorro es de -101,37 € (-117 %), lo que confirma que la tarifa fija es claramente más económica para este perfil de consumo."
   },
   "factors": [
     {
-      "tag": "volatilidad_extrema",
+      "tag": "volatilidad_pvpc",
       "icon": "bolt",
-      "title": "Volatilidad extrema de precios",
-      "body": "Los precios oscilaron entre -6 €/MWh y 380 €/MWh, con un encarecimiento del +50,8 % respecto al trimestre previo.",
-      "impact": "alta"
+      "title": "Alta volatilidad del mercado PVPC",
+      "body": "Los precios diarios oscilaron entre -6 €/MWh y 380 €/MWh, con picos superiores a 300 €/MWh en otoño, lo que introduce incertidumbre en la factura.",
+      "impact": "negativo"
     },
     {
-      "tag": "horas_cero",
-      "icon": "solar_power",
-      "title": "14 días con precio cero",
-      "body": "Se registraron 14 días con precio nulo en el mercado PVPC, impulsados por la generación renovable.",
-      "impact": "media"
-    },
-    {
-      "tag": "pico_invierno",
+      "tag": "tarifa_fija_competitiva",
       "icon": "local_fire_department",
-      "title": "Pico invernal de noviembre",
-      "body": "El máximo de 380 €/MWh se alcanzó el 4 de noviembre a las 20:00, reflejando la tensión estacional de la demanda.",
-      "impact": "alta"
+      "title": "Tarifa fija más económica",
+      "body": "El precio medio fijo de referencia es de 0,107 €/kWh frente a 0,229 €/kWh del PVPC, con 5 tarifas fijas disponibles en el mercado.",
+      "impact": "positivo"
+    },
+    {
+      "tag": "variacion_precio_medio",
+      "icon": "solar_power",
+      "title": "Incremento del precio medio",
+      "body": "El precio medio del periodo subió un 49,7 % respecto al periodo anterior, situándose en 171,63 €/MWh.",
+      "impact": "negativo"
     }
   ],
-  "golden_rule": "Con este perfil de consumo, la tarifa fija a 0,107 €/kWh es más estable y económica que el PVPC; evita la exposición a picos superiores a 300 €/MWh.",
+  "golden_rule": "Si buscas estabilidad en la factura y no quieres vigilar los horarios, elige la tarifa fija; si puedes desplazar el consumo a horas valle, el PVPC puede aprovechar precios muy bajos o nulos.",
   "annotations": [
     {
       "date": "2026-04-19",
       "time": "16:00",
-      "text": "Precio mínimo de -6 €/MWh (0,024 €/kWh).",
+      "text": "Precio mínimo del periodo: -6 €/MWh (0,024 €/kWh).",
       "kind": "min"
     },
     {
       "date": "2026-11-04",
       "time": "20:00",
-      "text": "Precio máximo de 380 €/MWh (0,47 €/kWh).",
+      "text": "Precio máximo del periodo: 380 €/MWh (0,47 €/kWh).",
       "kind": "max"
     }
   ]
