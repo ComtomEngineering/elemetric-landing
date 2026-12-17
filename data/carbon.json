@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T15:54:31Z",
+  "updated_at": "2026-12-17T11:34:02Z",
   "system": "ES",
   "summary": {
-    "latest_gco2": 203.4,
-    "latest_datetime": "2026-12-15T23:00:00+01:00",
-    "avg_30d_gco2": 113.5,
-    "month_household_kg": 30.6,
+    "latest_gco2": 218.8,
+    "latest_datetime": "2026-12-16T23:00:00+01:00",
+    "avg_30d_gco2": 117.4,
+    "month_household_kg": 31.7,
     "cleanest_day": {
       "date": "2026-11-18",
       "avg_gco2": 32.5,
@@ -18,13 +18,6 @@
     }
   },
   "days": [
-    {
-      "date": "2025-12-16",
-      "avg_gco2": 123.2,
-      "min_gco2": 100.9,
-      "max_gco2": 143.7,
-      "hours": 24
-    },
     {
       "date": "2025-12-17",
       "avg_gco2": 137.8,
@@ -2817,6 +2810,14 @@
       "avg_gco2": 178,
       "min_gco2": 102.5,
       "max_gco2": 216.3,
+      "hours": 24,
+      "omie_kwh": 0.2221
+    },
+    {
+      "date": "2026-12-16",
+      "avg_gco2": 167.1,
+      "min_gco2": 90.2,
+      "max_gco2": 218.8,
       "hours": 24
     }
   ]
