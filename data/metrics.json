@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T10:37:00Z",
+  "generated_at": "2026-12-20T10:42:44Z",
   "period_days": 90,
-  "period_start": "2026-09-20",
-  "period_end": "2026-12-19",
-  "avg_90d_mwh": 176.28,
-  "prev_period_avg_mwh": 116.47,
-  "delta_pct": 51.4,
+  "period_start": "2026-09-21",
+  "period_end": "2026-12-20",
+  "avg_90d_mwh": 176.67,
+  "prev_period_avg_mwh": 116.77,
+  "delta_pct": 51.3,
   "pvpc": {
     "avg_90d_kwh": 0.235,
     "tou": {
       "valle_kwh": 0.23,
-      "llano_kwh": 0.235,
-      "punta_kwh": 0.244
+      "llano_kwh": 0.237,
+      "punta_kwh": 0.245
     },
     "zero_price_days": 11
   },
@@ -36,10 +36,10 @@
     "split_p1": 0.3,
     "split_p2": 0.25,
     "split_p3": 0.45,
-    "pvpc_month_eur": 64.17,
+    "pvpc_month_eur": 64.38,
     "fixed_month_eur": 28.89,
-    "savings_eur": -105.84,
-    "savings_pct": -122.1
+    "savings_eur": -106.47,
+    "savings_pct": -122.8
   },
   "verdict": "FIJA"
 }
