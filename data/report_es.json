@@ -1,58 +1,52 @@
 {
-  "generated_at": "2026-12-21T14:40:03Z",
-  "period_start": "2026-09-22",
-  "period_end": "2026-12-21",
+  "generated_at": "2026-12-28T15:57:08Z",
+  "period_start": "2026-09-29",
+  "period_end": "2026-12-28",
   "metric_notes": {
-    "avg": "Consumo medio de 175,41 MWh en los últimos 90 días, un 49,3 % superior al período anterior (117,46 MWh).",
-    "min": "Mínimo de -6 €/MWh (0,024 €/kWh) el 2026-04-19 a las 16:00.",
-    "max": "Máximo de 380 €/MWh (0,47 €/kWh) el 2026-11-04 a las 20:00."
+    "avg": "El precio medio del PVPC en los 90 días fue de 0,23 €/kWh (172,56 €/MWh), un 39,9 % superior al periodo anterior (123,32 €/MWh).",
+    "min": "El mínimo se registró el 2026-04-19 a las 16:00: -6 €/MWh (0,024 €/kWh), con precios incluso negativos.",
+    "max": "El máximo se registró el 2026-11-04 a las 20:00: 380 €/MWh (0,47 €/kWh), en plena hora punta."
   },
   "verdict": {
     "label": "FIJA",
-    "title": "Tarifa fija: la opción más económica",
-    "body": "Con un precio fijo de 0,107 €/kWh frente a un PVPC medio de 0,234 €/kWh, la tarifa fija es más barata. Para un perfil de 270 kWh/mes, la factura fija sería de 28,89 € frente a 64,26 € con PVPC. Existen 5 tarifas fijas disponibles para comparar."
+    "title": "Tarifa fija: la opción más estable para este periodo",
+    "body": "Con un precio fijo de referencia de 0,107 €/kWh y 5 tarifas disponibles, la factura fija mensual (28,89 €) es muy inferior al PVPC (63,64 €) para un consumo de 270 kWh/mes. El PVPC muestra un diferencial negativo (-104,26 €, -120,3 %), por lo que la tarifa fija protege contra la volatilidad y los picos del mercado."
   },
   "factors": [
     {
-      "tag": "volatilidad",
+      "tag": "volatilidad_pvpc",
       "icon": "bolt",
-      "title": "Volatilidad extrema del mercado",
-      "body": "Los precios diarios oscilaron entre -6 €/MWh y 380 €/MWh, con picos por encima de 300 €/MWh en otoño, lo que hace impredecible la factura PVPC.",
+      "title": "Volatilidad y picos del PVPC",
+      "body": "El precio osciló entre -6 €/MWh y 380 €/MWh, con un máximo de 0,47 €/kWh en hora punta. Esta imprecisión encarece el recibo si no se ajusta el consumo a las horas valle.",
       "impact": "alto"
     },
     {
-      "tag": "renovables",
+      "tag": "tarifa_fija_benchmark",
+      "icon": "local_fire_department",
+      "title": "Tarifa fija de referencia",
+      "body": "Existen 5 tarifas fijas con precio medio de 0,107 €/kWh. Para 270 kWh/mes, el recibo fijo sería de 28,89 €, muy por debajo de los 63,64 € del PVPC medio.",
+      "impact": "positivo"
+    },
+    {
+      "tag": "horas_valle_y_ceros",
       "icon": "solar_power",
-      "title": "Generación renovable y precios cero",
-      "body": "Se registraron 11 días con precio cero en el período, impulsados por generación eólica y fotovoltaica, lo que beneficia a consumos flexibles en PVPC.",
-      "impact": "medio"
-    },
-    {
-      "tag": "demanda",
-      "icon": "air",
-      "title": "Demanda estacional de invierno",
-      "body": "Desde noviembre los promedios semanales superaron los 160 €/MWh y alcanzaron 226,66 €/MWh a finales de noviembre, encareciendo el PVPC.",
-      "impact": "alto"
+      "title": "Horas valle y precios cero",
+      "body": "Hubo 11 días con precio cero y la tarifa valle está en 0,221 €/kWh. Aprovechar estos periodos reduce el PVPC, pero requiere desplazar consumo a la noche o madrugada.",
+      "impact": "moderado"
     }
   ],
-  "golden_rule": "Si puedes desplazar consumo a horas valle, el PVPC puede aprovechar los precios cero; si buscas estabilidad y factura predecible, contrata una tarifa fija a 0,107 €/kWh, más barata que el PVPC medio en este período.",
+  "golden_rule": "Si no puedes desplazar el consumo a las horas valle y el PVPC promedia más de 0,20 €/kWh, elige la tarifa fija; solo compensa el PVPC si concentras el uso en valle y aprovechas los días de precio cero.",
   "annotations": [
     {
       "date": "2026-04-19",
       "time": "16:00",
-      "text": "Precio mínimo del período: -6 €/MWh (0,024 €/kWh).",
+      "text": "Mínimo del periodo: -6 €/MWh (0,024 €/kWh), precio negativo por exceso de generación renovable.",
       "kind": "min"
     },
     {
       "date": "2026-11-04",
       "time": "20:00",
-      "text": "Precio máximo del período: 380 €/MWh (0,47 €/kWh) en hora punta.",
-      "kind": "max"
-    },
-    {
-      "date": "2026-11-30",
-      "time": "08:00",
-      "text": "Precios invernales sostenidos: media semanal de 226,66 €/MWh.",
+      "text": "Máximo del periodo: 380 €/MWh (0,47 €/kWh), pico en hora punta.",
       "kind": "max"
     }
   ]

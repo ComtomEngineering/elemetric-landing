@@ -1,52 +1,52 @@
 {
-  "generated_at": "2026-12-21T14:40:03Z",
-  "period_start": "2026-09-22",
-  "period_end": "2026-12-21",
+  "generated_at": "2026-12-28T15:57:08Z",
+  "period_start": "2026-09-29",
+  "period_end": "2026-12-28",
   "metric_notes": {
-    "avg": "90-day average price: €175.41/MWh, up 49.3% vs the previous period (€117.46/MWh).",
-    "min": "Minimum price: €0.024/kWh (-€6/MWh) on 2026-04-19 at 16:00.",
-    "max": "Maximum price: €0.47/kWh (€380/MWh) on 2026-11-04 at 20:00."
+    "avg": "Average wholesale price over the last 90 days is 172.56 €/MWh, up 39.9% versus the previous period (123.32 €/MWh).",
+    "min": "Minimum price was -6.00 €/MWh (0.024 €/kWh) on 2026-04-19 at 16:00, reflecting negative wholesale prices.",
+    "max": "Maximum price spiked to 380.00 €/MWh (0.47 €/kWh) on 2026-11-04 at 20:00 during the evening peak."
   },
   "verdict": {
     "label": "FIJA",
     "title": "Fixed tariff recommended (FIJA)",
-    "body": "Fixed benchmarks are available (5 tariffs at €0.107/kWh). Over 90 days, fixed costs €28.89/month versus €64.26/month on PVPC, making PVPC €106.12 more expensive (-122.4% savings). Choose a fixed tariff."
+    "body": "Five fixed tariffs are available with a benchmark price of 0.107 €/kWh, well below the PVPC average of 0.23 €/kWh. For a typical 270 kWh/month profile, the fixed tariff costs 28.89 €/month versus 63.64 €/month on PVPC, making the fixed option clearly cheaper."
   },
   "factors": [
     {
       "tag": "price_volatility",
       "icon": "bolt",
-      "title": "Severe price spikes",
-      "body": "Prices spiked to €0.47/kWh on 2026-11-04 at 20:00, while negative prices occurred in spring, showing high PVPC exposure.",
+      "title": "Extreme wholesale price swings",
+      "body": "Prices ranged from -6 €/MWh to 380 €/MWh over the period, with a 90-day average of 172.56 €/MWh. This volatility makes indexed PVPC bills unpredictable.",
       "impact": "high"
     },
     {
-      "tag": "fixed_benchmark",
+      "tag": "fixed_tariff_benchmark",
       "icon": "local_fire_department",
-      "title": "Cheaper fixed alternative",
-      "body": "Five fixed tariffs are available at €0.107/kWh, costing €28.89/month versus €64.26/month on PVPC for this profile.",
-      "impact": "high"
+      "title": "Fixed tariffs are available and cheaper",
+      "body": "5 fixed tariffs benchmark at 0.107 €/kWh, well below the PVPC average of 0.23 €/kWh. For a 270 kWh/month household, the fixed option costs 28.89 €/month versus 63.64 €/month on PVPC.",
+      "impact": "positive"
     },
     {
-      "tag": "rising_trend",
-      "icon": "air",
-      "title": "Upward price trend",
-      "body": "The 90-day average price rose 49.3% to €175.41/MWh compared with the previous period, reducing PVPC competitiveness.",
-      "impact": "medium"
+      "tag": "zero_price_days",
+      "icon": "solar_power",
+      "title": "PVPC benefits from zero-price days",
+      "body": "PVPC registered 11 zero-price days in the period, mostly linked to high renewable output, but these do not offset the high average price.",
+      "impact": "neutral"
     }
   ],
-  "golden_rule": "When fixed tariffs exist and PVPC savings fall below -5%, switch to fixed; otherwise run a personal bill comparison before deciding.",
+  "golden_rule": "If you want bill certainty and stable or high consumption, choose a fixed tariff; PVPC only pays off if you can shift most usage to cheap off-peak hours and tolerate price spikes.",
   "annotations": [
     {
       "date": "2026-04-19",
       "time": "16:00",
-      "text": "Minimum price recorded: €0.024/kWh (-€6/MWh).",
+      "text": "Minimum wholesale price of -6 €/MWh (0.024 €/kWh), with negative prices recorded.",
       "kind": "min"
     },
     {
       "date": "2026-11-04",
       "time": "20:00",
-      "text": "Maximum price recorded: €0.47/kWh (€380/MWh).",
+      "text": "Maximum wholesale price of 380 €/MWh (0.47 €/kWh) during evening peak.",
       "kind": "max"
     }
   ]
