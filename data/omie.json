@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T13:26:53Z",
+  "updated_at": "2026-12-30T12:42:16Z",
   "system": "ES",
   "days": [
     {
@@ -2332,6 +2332,15 @@
       "min_time": "12:00",
       "max_time": "21:00",
       "energy_gwh": 5328.53
+    },
+    {
+      "date": "2026-12-28",
+      "avg_mwh": 69.86,
+      "min_mwh": 20.79,
+      "max_mwh": 129.75,
+      "min_time": "05:00",
+      "max_time": "21:00",
+      "energy_gwh": 6706.56
     }
   ]
 }
